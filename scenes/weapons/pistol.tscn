@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/weapons/hitscan_weapon.gd" id="1_script"]
+[ext_resource type="AudioStream" path="res://assets/sounds/pistol.wav" id="2_fire"]
+[ext_resource type="AudioStream" path="res://assets/sounds/reload.wav" id="3_reload"]
+[ext_resource type="AudioStream" path="res://assets/sounds/empty.wav" id="4_empty"]
+
+[node name="Pistol" type="Node3D"]
+script = ExtResource("1_script")
+weapon_name = "Pistola"
+model_node_name = "pistol_and_fist_4"
+crop_model = true
+model_crop_max_x = 0.1
+fire_rate = 4.0
+magazine_size = 12
+max_reserve = 0
+infinite_reserve = true
+reload_time = 1.0
+recoil_kick = 0.06
+recoil_angle = 10.0
+fire_sound = ExtResource("2_fire")
+reload_sound = ExtResource("3_reload")
+empty_sound = ExtResource("4_empty")
+damage = 15
+spread_degrees = 0.5
+impact_force = 1.0
+
+[node name="Model" type="Node3D" parent="."]
+transform = Transform3D(0.55, 0, 0, 0, 0.55, 0, 0, 0, 0.55, 0.25, -0.2, -0.38)
+
+[node name="Muzzle" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.169, -0.154, -0.498)
+
+[node name="MuzzleFlash" type="OmniLight3D" parent="Muzzle"]
+light_color = Color(1, 0.75, 0.35, 1)
+light_energy = 3.0
+omni_range = 4.0

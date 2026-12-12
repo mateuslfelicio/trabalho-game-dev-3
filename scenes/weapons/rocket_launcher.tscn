@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/weapons/projectile_weapon.gd" id="1_script"]
+[ext_resource type="AudioStream" path="res://assets/sounds/rocket_fire.wav" id="2_fire"]
+[ext_resource type="AudioStream" path="res://assets/sounds/reload.wav" id="3_reload"]
+[ext_resource type="AudioStream" path="res://assets/sounds/empty.wav" id="4_empty"]
+[ext_resource type="PackedScene" path="res://scenes/weapons/rocket.tscn" id="5_rocket"]
+
+[node name="RocketLauncher" type="Node3D"]
+script = ExtResource("1_script")
+weapon_name = "Lança-foguetes"
+model_node_name = "rocket_launcher_2"
+fire_rate = 1.25
+magazine_size = 1
+max_reserve = 10
+reload_time = 0.7
+recoil_kick = 0.15
+recoil_angle = 6.0
+fire_sound = ExtResource("2_fire")
+reload_sound = ExtResource("3_reload")
+empty_sound = ExtResource("4_empty")
+projectile_scene = ExtResource("5_rocket")
+
+[node name="Model" type="Node3D" parent="."]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0.2, -0.22, -0.3)
+
+[node name="Muzzle" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, -0.205, -0.543)
+
+[node name="MuzzleFlash" type="OmniLight3D" parent="Muzzle"]
+light_color = Color(1, 0.55, 0.2, 1)
+light_energy = 5.0
+omni_range = 6.0
