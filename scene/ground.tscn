@@ -16,7 +16,7 @@ normal_texture = ExtResource("2_xmgbl")
 uv1_scale = Vector3(10, 10, 10)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vtjbo"]
-size = Vector3(60, 0.2, 60)
+size = Vector3(60, 1, 60)
 
 [node name="Ground" type="Node3D" unique_id=1337763139]
 
@@ -27,4 +27,5 @@ surface_material_override/0 = SubResource("StandardMaterial3D_hor8m")
 [node name="GroundCollision" type="StaticBody3D" parent="." unique_id=1840283599]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="GroundCollision" unique_id=433783324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 shape = SubResource("BoxShape3D_vtjbo")
