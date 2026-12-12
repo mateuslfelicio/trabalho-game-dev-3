@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://xepyqby21u56"]
+
+[ext_resource type="PackedScene" uid="uid://d0cp1lohealv5" path="res://scene/enviroment/buildings/buildings_01.tscn" id="1_ry4o8"]
+[ext_resource type="PackedScene" uid="uid://qpf7qexmm2al" path="res://scene/enviroment/buildings/buildings_02.tscn" id="2_o22x8"]
+[ext_resource type="PackedScene" uid="uid://cgpu3avx7lx2j" path="res://scene/enviroment/buildings/buildings_03.tscn" id="3_84a8p"]
+[ext_resource type="PackedScene" uid="uid://c7v4u5ibr8j1a" path="res://scene/enviroment/buildings/buildings_04.tscn" id="4_3eg5y"]
+[ext_resource type="PackedScene" uid="uid://dc3jqksopbpo5" path="res://scene/enviroment/buildings/buildings_05.tscn" id="5_lvml8"]
+[ext_resource type="PackedScene" uid="uid://qid545ahx488" path="res://scene/enviroment/buildings/buildings_06.tscn" id="6_r2se7"]
+[ext_resource type="PackedScene" uid="uid://bg5cgmepif7x3" path="res://scene/enviroment/buildings/buildings_07.tscn" id="7_m775l"]
+
+[node name="Buildings" type="Node3D" unique_id=686827755]
+
+[node name="Buildings_01" parent="." unique_id=712420369 instance=ExtResource("1_ry4o8")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, -22.7239, 0, -20.109077)
+
+[node name="Buildings_02" parent="." unique_id=1042920226 instance=ExtResource("2_o22x8")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 9.073203, 0, -23.191032)
+
+[node name="Buildings_03" parent="." unique_id=749395020 instance=ExtResource("3_84a8p")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, -18.260105, 0, -7.4632688)
+
+[node name="Buildings_04" parent="." unique_id=112623419 instance=ExtResource("4_3eg5y")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, -5.9139585, 0, 21.906105)
+
+[node name="Buildings_05" parent="." unique_id=32977982 instance=ExtResource("5_lvml8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.481556, 0, 9.970759)
+
+[node name="Buildings_06" parent="." unique_id=628695700 instance=ExtResource("6_r2se7")]
+transform = Transform3D(-6.5567085e-09, 0, -0.15, 0, 0.15, 0, 0.15, 0, -6.5567085e-09, 20.38916, 0, 0)
+
+[node name="Buildings_07" parent="." unique_id=320615470 instance=ExtResource("7_m775l")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, -11.992055, 0, 5.7349577)
+
+[node name="Buildings_08" parent="." unique_id=1137953963 instance=ExtResource("7_m775l")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 24.214396, 0, 21.091139)
+
+[node name="Buildings_09" parent="." unique_id=66836504 instance=ExtResource("5_lvml8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.727307, 0, 12.103532)
+
+[node name="Buildings_10" parent="." unique_id=1736533135 instance=ExtResource("2_o22x8")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.1935625, 0, 24.26678)
+
+[node name="Buildings_11" parent="." unique_id=7617271 instance=ExtResource("1_ry4o8")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 11.403601, 0, -12.309477)
+
+[node name="Buildings_12" parent="." unique_id=1149901086 instance=ExtResource("6_r2se7")]
+transform = Transform3D(-0.15, 0, -1.3113417e-08, 0, 0.15, 0, 1.3113417e-08, 0, -0.15, -5.4824963, 0, -17.343956)
+
+[node name="Buildings_13" parent="." unique_id=990976734 instance=ExtResource("4_3eg5y")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, -17.277767, 0, 20.667677)
