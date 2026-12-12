@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://5vwddrer4cim"]
 
 [ext_resource type="Script" uid="uid://ciys0tholcgha" path="res://scripts/main_menu.gd" id="1_28flt"]
-[ext_resource type="PackedScene" path="res://scenes/game.tscn" id="2_game"]
+[ext_resource type="PackedScene" uid="uid://cve8nhp858njj" path="res://scene/main_game.tscn" id="2_game"]
 
 [node name="MainMenu" type="Control" unique_id=1858009167]
 layout_mode = 3
@@ -106,7 +106,7 @@ theme_override_font_sizes/normal_font_size = 24
 text = "Mover - W A S D
 Pular - Espaço
 Correr - Shift
-Agachar - Ctrl / C
+Agachar - C
 Atirar - Mouse Esquerdo
 Recarregar - R
 Armas - 1 / 2 / 3 ou Scroll
