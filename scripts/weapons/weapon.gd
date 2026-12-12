@@ -26,6 +26,8 @@ const HOLSTER_OFFSET := Vector3(0.0, -0.35, 0.0)
 @export var automatic := false
 
 @export_group("Munição")
+## Tipo de munição que os pickups entregam para esta arma (ex.: "shells"). Vazio = não recebe pickup.
+@export var ammo_type: StringName
 @export var magazine_size := 12
 @export var max_reserve := 48
 @export var infinite_reserve := false
@@ -133,9 +135,13 @@ func cancel_reload() -> void:
 	model.rotation = _rest_rotation
 
 
-func add_ammo(amount: int) -> void:
-	reserve_ammo = mini(reserve_ammo + amount, max_reserve)
-	_emit_ammo()
+## Soma munição na reserva até o máximo e devolve quanto realmente entrou.
+func add_ammo(amount: int) -> int:
+	var added := clampi(amount, 0, max_reserve - reserve_ammo)
+	if added > 0:
+		reserve_ammo += added
+		_emit_ammo()
+	return added
 
 
 func holster() -> void:

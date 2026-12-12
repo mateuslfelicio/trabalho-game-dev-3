@@ -9,17 +9,21 @@ extends Control
 @onready var ammo_label: Label = $WeaponPanel/AmmoLabel
 @onready var damage_flash: ColorRect = $DamageFlash
 @onready var death_label: Label = $DeathLabel
+@onready var pickup_label: Label = $PickupLabel
 
 var _last_health := 0
+var _pickup_tween: Tween
 
 
 func _ready() -> void:
 	death_label.hide()
+	pickup_label.modulate.a = 0.0
 	damage_flash.color.a = 0.0
 	player.health_changed.connect(_on_health_changed)
 	player.died.connect(_on_player_died)
 	player.weapon_manager.weapon_changed.connect(_on_weapon_changed)
 	player.weapon_manager.ammo_changed.connect(_on_ammo_changed)
+	player.weapon_manager.ammo_picked.connect(_on_ammo_picked)
 
 	_last_health = player.health
 	_on_health_changed(player.health, player.max_health)
@@ -46,6 +50,16 @@ func _on_ammo_changed(in_magazine: int, reserve: int) -> void:
 	var weapon := player.weapon_manager.current
 	var reserve_text := "∞" if weapon.infinite_reserve else str(reserve)
 	ammo_label.text = "%d / %s" % [in_magazine, reserve_text]
+
+
+func _on_ammo_picked(weapon: Weapon, amount: int) -> void:
+	pickup_label.text = "+%d munição de %s" % [amount, weapon.weapon_name]
+	pickup_label.modulate.a = 1.0
+	if _pickup_tween:
+		_pickup_tween.kill()
+	_pickup_tween = create_tween()
+	_pickup_tween.tween_interval(1.0)
+	_pickup_tween.tween_property(pickup_label, "modulate:a", 0.0, 0.5)
 
 
 func _on_player_died() -> void:

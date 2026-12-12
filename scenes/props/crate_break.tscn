@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/props/one_shot_effect.gd" id="1_script"]
+[ext_resource type="AudioStream" path="res://assets/sounds/crate_break.wav" id="2_sound"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wood"]
+albedo_color = Color(0.5, 0.33, 0.18, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_splinter"]
+material = SubResource("StandardMaterial3D_wood")
+size = Vector3(0.08, 0.04, 0.22)
+
+[node name="CrateBreak" type="Node3D"]
+script = ExtResource("1_script")
+
+[node name="Splinters" type="CPUParticles3D" parent="."]
+emitting = false
+amount = 16
+lifetime = 1.2
+one_shot = true
+explosiveness = 1.0
+mesh = SubResource("BoxMesh_splinter")
+emission_shape = 3
+emission_box_extents = Vector3(0.3, 0.3, 0.3)
+direction = Vector3(0, 1, 0)
+spread = 70.0
+initial_velocity_min = 2.0
+initial_velocity_max = 5.0
+angular_velocity_min = -360.0
+angular_velocity_max = 360.0
+particle_flag_rotate_y = true
+scale_amount_min = 0.6
+scale_amount_max = 1.4
+
+[node name="Sound" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("2_sound")
+unit_size = 8.0

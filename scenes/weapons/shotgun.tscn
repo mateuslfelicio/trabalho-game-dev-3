@@ -10,6 +10,7 @@ script = ExtResource("1_script")
 weapon_name = "Escopeta"
 model_node_name = "shotgun_1"
 fire_rate = 1.2
+ammo_type = &"shells"
 magazine_size = 8
 max_reserve = 40
 reload_time = 1.4
