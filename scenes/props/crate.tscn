@@ -1,22 +1,50 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://scripts/props/crate.gd" id="1_script"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_crate"]
-albedo_color = Color(0.55, 0.38, 0.2, 1)
-
-[sub_resource type="BoxMesh" id="BoxMesh_crate"]
-material = SubResource("StandardMaterial3D_crate")
+[ext_resource type="PackedScene" uid="uid://cu7vgfpo27v0c" path="res://assets/barrels/barril/Crates_and_barrels_glb.glb" id="2_model"]
+[ext_resource type="PackedScene" path="res://scenes/props/crate_break.tscn" id="3_break"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_crate"]
+size = Vector3(0.774, 0.774, 0.774)
 
 [node name="Crate" type="RigidBody3D"]
 collision_mask = 7
 mass = 3.0
 script = ExtResource("1_script")
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
-mesh = SubResource("BoxMesh_crate")
+break_effect_scene = ExtResource("3_break")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 shape = SubResource("BoxShape3D_crate")
+
+[node name="Model" parent="." instance=ExtResource("2_model")]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 0, -0.387, -0.0387)
+
+[node name="Chest_1" parent="Model" index="0"]
+visible = false
+
+[node name="Crate_2" parent="Model" index="2"]
+visible = false
+
+[node name="Barrel_1" parent="Model" index="3"]
+visible = false
+
+[node name="Barrel_1_open" parent="Model" index="4"]
+visible = false
+
+[node name="Crate_1_open" parent="Model" index="5"]
+visible = false
+
+[node name="Barrel_2_keg" parent="Model" index="6"]
+visible = false
+
+[node name="Barrel_Stand" parent="Model" index="7"]
+visible = false
+
+[node name="Crate_lid" parent="Model" index="8"]
+visible = false
+
+[node name="Barrel_lid" parent="Model" index="9"]
+visible = false
+
+[node name="Crate_Broken" parent="Model" index="10"]
+visible = false
