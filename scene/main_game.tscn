@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cve8nhp858njj"]
+
+[ext_resource type="PackedScene" uid="uid://j32y0yqx2vrc" path="res://scene/ground.tscn" id="1_u115g"]
+[ext_resource type="PackedScene" uid="uid://t6eqdjhxdjoc" path="res://scene/barriers.tscn" id="2_02eqj"]
+[ext_resource type="PackedScene" uid="uid://xepyqby21u56" path="res://scene/buildings.tscn" id="3_50rem"]
+[ext_resource type="PackedScene" uid="uid://dtsth14a2rvji" path="res://scene/props.tscn" id="4_02eqj"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_tjqua"]
+
+[sub_resource type="Sky" id="Sky_cqbp4"]
+sky_material = SubResource("ProceduralSkyMaterial_tjqua")
+
+[sub_resource type="Environment" id="Environment_eofqg"]
+background_mode = 2
+sky = SubResource("Sky_cqbp4")
+
+[node name="mainGame" type="Node3D" unique_id=922001163]
+
+[node name="barriers" parent="." unique_id=1799700808 instance=ExtResource("2_02eqj")]
+
+[node name="Buildings" parent="." unique_id=686827755 instance=ExtResource("3_50rem")]
+
+[node name="Ground" parent="." unique_id=1337763139 instance=ExtResource("1_u115g")]
+
+[node name="props" parent="." unique_id=1250000464 instance=ExtResource("4_02eqj")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=290379446]
+environment = SubResource("Environment_eofqg")

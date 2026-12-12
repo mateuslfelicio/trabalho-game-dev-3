@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://e8di0nyxnum1"]
+
+[ext_resource type="PackedScene" uid="uid://cu7vgfpo27v0c" path="res://assets/barrels/barril/Crates_and_barrels_glb.glb" id="1_peom6"]
+
+[node name="Crates_and_barrels_glb" unique_id=1651813236 instance=ExtResource("1_peom6")]
+
+[node name="Chest_1" parent="." index="0" unique_id=1953652755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9020934, 0, 0)
+
+[node name="Chest_1_lid" parent="Chest_1" index="0" unique_id=89355152]
+transform = Transform3D(1, 0, 0, 0, 0.95469534, -0.29758543, 0, 0.29758543, 0.95469534, 0, -0.08302927, -0.15856922)
+
+[node name="Crate_1" parent="." index="1" unique_id=527987284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5926852, 0, 0)
+
+[node name="Barrel_1" parent="." index="3" unique_id=1400555625]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.2798936)
+
+[node name="Barrel_1_open" parent="." index="4" unique_id=240194633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.80794764, 0, 0)
+
+[node name="Barrel_2_keg" parent="." index="6" unique_id=894682531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.9092171)

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cgpu3avx7lx2j"]
+
+[ext_resource type="PackedScene" uid="uid://cc5whwpxk6tu0" path="res://assets/apocalyptic/LowPoly-Apocalyptic-Buildings-By-Majadroid/fbx files/building-03.fbx" id="1_pqxm8"]
+
+[node name="Buildings_03" type="Node3D" unique_id=712420369]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 0, 0, 0)
+
+[node name="building-03" parent="." unique_id=255235968 instance=ExtResource("1_pqxm8")]

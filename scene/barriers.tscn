@@ -1,0 +1,638 @@
+[gd_scene format=3 uid="uid://t6eqdjhxdjoc"]
+
+[ext_resource type="PackedScene" uid="uid://d4bjfn2k5xccc" path="res://assets/gas_station/road_barrier.glb" id="1_su88d"]
+
+[node name="barriers" type="Node3D" unique_id=1799700808]
+
+[node name="road_barrier2" parent="." unique_id=34161338 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -29.099577)
+
+[node name="road_barrier11" parent="." unique_id=495506871 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.432188, 0, -29.099577)
+
+[node name="road_barrier3" parent="." unique_id=2105759057 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5124121, 0, -29.099577)
+
+[node name="road_barrier10" parent="." unique_id=1358724350 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.653326, 0, -29.099577)
+
+[node name="road_barrier4" parent="." unique_id=635087568 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.106245, 0, -29.099577)
+
+[node name="road_barrier9" parent="." unique_id=851114498 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.059493, 0, -29.099577)
+
+[node name="road_barrier5" parent="." unique_id=456188920 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8851075, 0, -29.099577)
+
+[node name="road_barrier6" parent="." unique_id=260814242 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3975196, 0, -29.099577)
+
+[node name="road_barrier7" parent="." unique_id=1398775507 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.9913526, 0, -29.099577)
+
+[node name="road_barrier13" parent="." unique_id=1674569493 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.538433, 0, -29.099577)
+
+[node name="road_barrier8" parent="." unique_id=1042172753 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.547081, 0, -29.099577)
+
+[node name="road_barrier12" parent="." unique_id=1872164264 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.944601, 0, -29.099577)
+
+[node name="road_barrier14" parent="." unique_id=933822964 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.281227, 0, -29.099577)
+
+[node name="road_barrier15" parent="." unique_id=805018872 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.849039, 0, -29.099577)
+
+[node name="road_barrier16" parent="." unique_id=295700336 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.768814, 0, -29.099577)
+
+[node name="road_barrier17" parent="." unique_id=672115099 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.627901, 0, -29.099577)
+
+[node name="road_barrier18" parent="." unique_id=389567998 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.174982, 0, -29.099577)
+
+[node name="road_barrier19" parent="." unique_id=959663916 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.221734, 0, -29.099577)
+
+[node name="road_barrier20" parent="." unique_id=994211655 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.39612, 0, -29.099577)
+
+[node name="road_barrier21" parent="." unique_id=1227779556 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.883707, 0, -29.099577)
+
+[node name="road_barrier22" parent="." unique_id=63324330 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.289875, 0, -29.099577)
+
+[node name="road_barrier23" parent="." unique_id=1756907445 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.742794, 0, -29.099577)
+
+[node name="road_barrier24" parent="." unique_id=595113039 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.734146, 0, -29.099577)
+
+[node name="road_barrier25" parent="." unique_id=1891440342 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.336626, 0, -29.099577)
+
+[node name="road_barrier26" parent="." unique_id=707669015 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.281227, 0, -29.099577)
+
+[node name="road_barrier27" parent="." unique_id=12851734 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.768814, 0, -29.099577)
+
+[node name="road_barrier28" parent="." unique_id=94471317 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.627901, 0, -29.099577)
+
+[node name="road_barrier29" parent="." unique_id=1157119685 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.174982, 0, -29.099577)
+
+[node name="road_barrier30" parent="." unique_id=1542883269 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.221734, 0, -29.099577)
+
+[node name="road_barrier31" parent="." unique_id=6662226 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.39612, 0, -29.099577)
+
+[node name="road_barrier32" parent="." unique_id=1103338535 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.883707, 0, -29.099577)
+
+[node name="road_barrier33" parent="." unique_id=1641199901 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.289875, 0, -29.099577)
+
+[node name="road_barrier34" parent="." unique_id=353345384 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.734146, 0, -29.099577)
+
+[node name="road_barrier35" parent="." unique_id=1250293412 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.500008, 0, -29.099577)
+
+[node name="road_barrier36" parent="." unique_id=1001548819 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.721146, 0, -29.099577)
+
+[node name="road_barrier37" parent="." unique_id=971001693 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.127312, 0, -29.099577)
+
+[node name="road_barrier38" parent="." unique_id=761796977 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.606253, 0, -29.099577)
+
+[node name="road_barrier39" parent="." unique_id=734016495 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.01242, 0, -29.099577)
+
+[node name="road_barrier40" parent="." unique_id=986534254 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.606253, 0, -29.099577)
+
+[node name="road_barrier41" parent="." unique_id=1576125285 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.01242, 0, -29.099577)
+
+[node name="road_barrier42" parent="." unique_id=269845600 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.888721, 0, -29.099577)
+
+[node name="road_barrier43" parent="." unique_id=1683097770 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.29489, 0, -29.099577)
+
+[node name="road_barrier44" parent="." unique_id=2092032350 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.888721, 0, -29.099577)
+
+[node name="road_barrier45" parent="." unique_id=1477501984 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.29489, 0, -29.099577)
+
+[node name="road_barrier46" parent="." unique_id=180917314 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.06403, 0, 29.332907)
+
+[node name="road_barrier47" parent="." unique_id=1349328255 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.657864, 0, 29.332907)
+
+[node name="road_barrier48" parent="." unique_id=1953490777 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.832249, 0, 29.332907)
+
+[node name="road_barrier49" parent="." unique_id=1153407630 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.319836, 0, 29.332907)
+
+[node name="road_barrier50" parent="." unique_id=1781679606 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.726004, 0, 29.332907)
+
+[node name="road_barrier51" parent="." unique_id=1329535459 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.170275, 0, 29.332907)
+
+[node name="road_barrier52" parent="." unique_id=1236920164 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 29.332907)
+
+[node name="road_barrier53" parent="." unique_id=792188940 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.432188, 0, 29.332907)
+
+[node name="road_barrier54" parent="." unique_id=948567541 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5124121, 0, 29.332907)
+
+[node name="road_barrier55" parent="." unique_id=999095628 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.653326, 0, 29.332907)
+
+[node name="road_barrier56" parent="." unique_id=1070865913 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.106245, 0, 29.332907)
+
+[node name="road_barrier57" parent="." unique_id=483283964 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.059493, 0, 29.332907)
+
+[node name="road_barrier58" parent="." unique_id=1505942930 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8851075, 0, 29.332907)
+
+[node name="road_barrier59" parent="." unique_id=904026863 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3975196, 0, 29.332907)
+
+[node name="road_barrier60" parent="." unique_id=816895261 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.9913526, 0, 29.332907)
+
+[node name="road_barrier61" parent="." unique_id=2095058236 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.538433, 0, 29.332907)
+
+[node name="road_barrier62" parent="." unique_id=1877024129 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.547081, 0, 29.332907)
+
+[node name="road_barrier63" parent="." unique_id=774272699 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.944601, 0, 29.332907)
+
+[node name="road_barrier64" parent="." unique_id=969364020 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.281227, 0, 29.332907)
+
+[node name="road_barrier65" parent="." unique_id=344628126 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.849039, 0, 29.332907)
+
+[node name="road_barrier66" parent="." unique_id=1082253102 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.768814, 0, 29.332907)
+
+[node name="road_barrier67" parent="." unique_id=1803860099 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.627901, 0, 29.332907)
+
+[node name="road_barrier68" parent="." unique_id=270806740 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.174982, 0, 29.332907)
+
+[node name="road_barrier69" parent="." unique_id=1170961753 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.221734, 0, 29.332907)
+
+[node name="road_barrier70" parent="." unique_id=1613135498 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.39612, 0, 29.332907)
+
+[node name="road_barrier71" parent="." unique_id=1458489981 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.883707, 0, 29.332907)
+
+[node name="road_barrier72" parent="." unique_id=150235151 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.289875, 0, 29.332907)
+
+[node name="road_barrier73" parent="." unique_id=639421710 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.742794, 0, 29.332907)
+
+[node name="road_barrier74" parent="." unique_id=2073963873 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.734146, 0, 29.332907)
+
+[node name="road_barrier75" parent="." unique_id=1748328930 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.336626, 0, 29.332907)
+
+[node name="road_barrier76" parent="." unique_id=414424739 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.281227, 0, 29.332907)
+
+[node name="road_barrier77" parent="." unique_id=1542630550 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.768814, 0, 29.332907)
+
+[node name="road_barrier78" parent="." unique_id=163316324 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.627901, 0, 29.332907)
+
+[node name="road_barrier79" parent="." unique_id=1339881703 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.174982, 0, 29.332907)
+
+[node name="road_barrier80" parent="." unique_id=1471108922 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.221734, 0, 29.332907)
+
+[node name="road_barrier81" parent="." unique_id=105318813 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.39612, 0, 29.332907)
+
+[node name="road_barrier82" parent="." unique_id=1978116162 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.883707, 0, 29.332907)
+
+[node name="road_barrier83" parent="." unique_id=217890616 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.289875, 0, 29.332907)
+
+[node name="road_barrier84" parent="." unique_id=822712352 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.734146, 0, 29.332907)
+
+[node name="road_barrier85" parent="." unique_id=763850909 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.500008, 0, 29.332907)
+
+[node name="road_barrier86" parent="." unique_id=60410972 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.721146, 0, 29.332907)
+
+[node name="road_barrier87" parent="." unique_id=417280114 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.127312, 0, 29.332907)
+
+[node name="road_barrier88" parent="." unique_id=1153597223 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.606253, 0, 29.332907)
+
+[node name="road_barrier89" parent="." unique_id=1027787462 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.01242, 0, 29.332907)
+
+[node name="road_barrier90" parent="." unique_id=1334387276 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.606253, 0, 29.332907)
+
+[node name="road_barrier91" parent="." unique_id=113878528 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.01242, 0, 29.332907)
+
+[node name="road_barrier92" parent="." unique_id=622132254 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.888721, 0, 29.332907)
+
+[node name="road_barrier93" parent="." unique_id=619696889 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.29489, 0, 29.332907)
+
+[node name="road_barrier94" parent="." unique_id=1898430793 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.888721, 0, 29.332907)
+
+[node name="road_barrier95" parent="." unique_id=1819678378 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.29489, 0, 29.332907)
+
+[node name="road_barrier96" parent="." unique_id=557000901 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.06403, 0, 29.332907)
+
+[node name="road_barrier97" parent="." unique_id=514038789 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.657864, 0, 29.332907)
+
+[node name="road_barrier98" parent="." unique_id=15518822 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.832249, 0, 29.332907)
+
+[node name="road_barrier99" parent="." unique_id=324209960 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.319836, 0, 29.332907)
+
+[node name="road_barrier100" parent="." unique_id=402183908 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.726004, 0, 29.332907)
+
+[node name="road_barrier101" parent="." unique_id=1126182397 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.170275, 0, 29.332907)
+
+[node name="road_barrier102" parent="." unique_id=914781134 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 29.332907)
+
+[node name="road_barrier103" parent="." unique_id=707705725 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.432188, 0, 29.332907)
+
+[node name="road_barrier104" parent="." unique_id=1979313054 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5124121, 0, 29.332907)
+
+[node name="road_barrier105" parent="." unique_id=575722050 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.653326, 0, 29.332907)
+
+[node name="road_barrier106" parent="." unique_id=1377632457 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.106245, 0, 29.332907)
+
+[node name="road_barrier107" parent="." unique_id=2009804253 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.059493, 0, 29.332907)
+
+[node name="road_barrier108" parent="." unique_id=1796024083 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8851075, 0, 29.332907)
+
+[node name="road_barrier109" parent="." unique_id=961950945 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3975196, 0, 29.332907)
+
+[node name="road_barrier110" parent="." unique_id=1104305586 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.9913526, 0, 29.332907)
+
+[node name="road_barrier111" parent="." unique_id=1123154155 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.538433, 0, 29.332907)
+
+[node name="road_barrier112" parent="." unique_id=1132826781 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.547081, 0, 29.332907)
+
+[node name="road_barrier113" parent="." unique_id=950436436 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.944601, 0, 29.332907)
+
+[node name="road_barrier114" parent="." unique_id=619272634 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.281227, 0, 29.332907)
+
+[node name="road_barrier115" parent="." unique_id=1952223909 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.849039, 0, 29.332907)
+
+[node name="road_barrier116" parent="." unique_id=1430684515 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.768814, 0, 29.332907)
+
+[node name="road_barrier117" parent="." unique_id=1516618361 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.627901, 0, 29.332907)
+
+[node name="road_barrier118" parent="." unique_id=127130378 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.174982, 0, 29.332907)
+
+[node name="road_barrier119" parent="." unique_id=1232547860 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.221734, 0, 29.332907)
+
+[node name="road_barrier120" parent="." unique_id=1014140138 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.39612, 0, 29.332907)
+
+[node name="road_barrier121" parent="." unique_id=1800845767 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.883707, 0, 29.332907)
+
+[node name="road_barrier122" parent="." unique_id=1887137984 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.289875, 0, 29.332907)
+
+[node name="road_barrier123" parent="." unique_id=1441576904 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.742794, 0, 29.332907)
+
+[node name="road_barrier124" parent="." unique_id=938554306 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.734146, 0, 29.332907)
+
+[node name="road_barrier125" parent="." unique_id=11314958 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.336626, 0, 29.332907)
+
+[node name="road_barrier126" parent="." unique_id=219223872 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.281227, 0, 29.332907)
+
+[node name="road_barrier127" parent="." unique_id=479816353 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.768814, 0, 29.332907)
+
+[node name="road_barrier128" parent="." unique_id=2071801996 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.627901, 0, 29.332907)
+
+[node name="road_barrier129" parent="." unique_id=1904528352 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.174982, 0, 29.332907)
+
+[node name="road_barrier130" parent="." unique_id=1795476671 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.221734, 0, 29.332907)
+
+[node name="road_barrier131" parent="." unique_id=621387330 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.39612, 0, 29.332907)
+
+[node name="road_barrier132" parent="." unique_id=1038015433 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.883707, 0, 29.332907)
+
+[node name="road_barrier133" parent="." unique_id=1166389514 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.289875, 0, 29.332907)
+
+[node name="road_barrier134" parent="." unique_id=453054042 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.734146, 0, 29.332907)
+
+[node name="road_barrier135" parent="." unique_id=2131545773 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.500008, 0, 29.332907)
+
+[node name="road_barrier136" parent="." unique_id=1965088024 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.721146, 0, 29.332907)
+
+[node name="road_barrier137" parent="." unique_id=638324547 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.127312, 0, 29.332907)
+
+[node name="road_barrier138" parent="." unique_id=1261898180 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.606253, 0, 29.332907)
+
+[node name="road_barrier139" parent="." unique_id=578436440 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.01242, 0, 29.332907)
+
+[node name="road_barrier140" parent="." unique_id=1200585854 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.606253, 0, 29.332907)
+
+[node name="road_barrier141" parent="." unique_id=542672182 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.01242, 0, 29.332907)
+
+[node name="road_barrier142" parent="." unique_id=849179768 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.888721, 0, 29.332907)
+
+[node name="road_barrier143" parent="." unique_id=74054758 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.29489, 0, 29.332907)
+
+[node name="road_barrier144" parent="." unique_id=376713839 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.888721, 0, 29.332907)
+
+[node name="road_barrier145" parent="." unique_id=1565726125 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.29489, 0, 29.332907)
+
+[node name="road_barrier146" parent="." unique_id=132669629 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.94657, 0, 6.992)
+
+[node name="road_barrier147" parent="." unique_id=1631513501 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.913105, 0, -1.494)
+
+[node name="road_barrier148" parent="." unique_id=336317313 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.832249, 0, 3.5858822)
+
+[node name="road_barrier149" parent="." unique_id=1763003880 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.87581, 0, 1.7724018)
+
+[node name="road_barrier150" parent="." unique_id=1834721743 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.81256, 0.04513073, 0.22644949)
+
+[node name="road_barrier151" parent="." unique_id=693775526 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.813944, 0.07067299, 5.107294)
+
+[node name="road_barrier164" parent="." unique_id=1538287676 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.93113, 0, 8.628)
+
+[node name="road_barrier166" parent="." unique_id=2108906687 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.924103, 0.06295806, 10.563)
+
+[node name="road_barrier176" parent="." unique_id=1621941450 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.959074, 0, -3.812)
+
+[node name="road_barrier177" parent="." unique_id=1796122680 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.923256, 0, -6.181)
+
+[node name="road_barrier152" parent="." unique_id=1158313717 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.94657, 0, -11.793029)
+
+[node name="road_barrier153" parent="." unique_id=933799634 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.913105, 0, -20.27903)
+
+[node name="road_barrier154" parent="." unique_id=545120037 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.832249, 0, -15.199147)
+
+[node name="road_barrier155" parent="." unique_id=790530711 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.87581, 0, -17.012627)
+
+[node name="road_barrier156" parent="." unique_id=326484287 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.81256, 0.04513073, -18.558578)
+
+[node name="road_barrier157" parent="." unique_id=1487467240 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.813944, 0.07067299, -13.677735)
+
+[node name="road_barrier165" parent="." unique_id=1116269511 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.93113, 0, -10.157029)
+
+[node name="road_barrier167" parent="." unique_id=59474810 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.924103, 0.05112171, -8.22203)
+
+[node name="road_barrier178" parent="." unique_id=1727890539 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.959074, 0, -22.59703)
+
+[node name="road_barrier179" parent="." unique_id=1773072571 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.923256, 0, -24.96603)
+
+[node name="road_barrier180" parent="." unique_id=67094100 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.923256, 0, -26.910118)
+
+[node name="road_barrier158" parent="." unique_id=2140475663 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.94657, 0, 21.128716)
+
+[node name="road_barrier159" parent="." unique_id=1232921470 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.913105, 0, 12.642715)
+
+[node name="road_barrier160" parent="." unique_id=1930307913 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.832249, 0, 17.722599)
+
+[node name="road_barrier161" parent="." unique_id=1454799637 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.87581, 0, 15.909118)
+
+[node name="road_barrier162" parent="." unique_id=485915035 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.81256, 0.04513073, 14.363165)
+
+[node name="road_barrier163" parent="." unique_id=1241080310 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.813944, 0.07067299, 19.24401)
+
+[node name="road_barrier168" parent="." unique_id=2093627697 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.93113, 0, 22.764717)
+
+[node name="road_barrier169" parent="." unique_id=1534968556 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.924103, 0.034264088, 24.699715)
+
+[node name="road_barrier170" parent="." unique_id=1895335584 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28.924103, 0.15233088, 27.208775)
+
+[node name="road_barrier171" parent="." unique_id=1759465105 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.781706, 0, 6.992)
+
+[node name="road_barrier172" parent="." unique_id=1621825568 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.81517, 0, -1.494)
+
+[node name="road_barrier173" parent="." unique_id=1114675336 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.896027, 0, 3.5858822)
+
+[node name="road_barrier174" parent="." unique_id=643139030 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.852465, 0, 1.7724018)
+
+[node name="road_barrier175" parent="." unique_id=1875232408 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.915716, 0.04513073, 0.22644949)
+
+[node name="road_barrier181" parent="." unique_id=780950764 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.914331, 0.07067299, 5.107294)
+
+[node name="road_barrier182" parent="." unique_id=475390297 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.797146, 0, 8.628)
+
+[node name="road_barrier183" parent="." unique_id=1778854151 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.804173, 0.07206535, 10.563)
+
+[node name="road_barrier184" parent="." unique_id=1219979015 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.769201, 0, -3.812)
+
+[node name="road_barrier185" parent="." unique_id=531894036 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.80502, 0, -6.181)
+
+[node name="road_barrier186" parent="." unique_id=563585154 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.781706, 0.13058269, -11.793029)
+
+[node name="road_barrier187" parent="." unique_id=1576942190 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.81517, 0.11021054, -20.27903)
+
+[node name="road_barrier188" parent="." unique_id=695626990 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.896027, 0, -15.199147)
+
+[node name="road_barrier189" parent="." unique_id=1968711458 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.852465, 0, -17.012627)
+
+[node name="road_barrier190" parent="." unique_id=617146870 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.915716, 0.04513073, -18.558578)
+
+[node name="road_barrier191" parent="." unique_id=1890821011 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.914331, 0.07067299, -13.677735)
+
+[node name="road_barrier192" parent="." unique_id=776807723 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.797146, 0, -10.157029)
+
+[node name="road_barrier193" parent="." unique_id=1979739337 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.804173, 0.12930167, -8.22203)
+
+[node name="road_barrier194" parent="." unique_id=387689389 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.781706, 0.067148924, 22.59681)
+
+[node name="road_barrier195" parent="." unique_id=195528649 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.81517, 0, 12.642715)
+
+[node name="road_barrier196" parent="." unique_id=783224776 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.896027, 0, 18.383024)
+
+[node name="road_barrier197" parent="." unique_id=436919336 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.852465, 0, 16.355492)
+
+[node name="road_barrier198" parent="." unique_id=1566083738 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.915716, 0.04513073, 14.363165)
+
+[node name="road_barrier199" parent="." unique_id=384824818 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.914331, 0.07067299, 20.586605)
+
+[node name="road_barrier200" parent="." unique_id=1609353600 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.797146, 0.22509885, 25.74399)
+
+[node name="road_barrier201" parent="." unique_id=1994264579 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.81517, 0, -27.343557)
+
+[node name="road_barrier202" parent="." unique_id=1269551610 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.896027, 0, -22.263676)
+
+[node name="road_barrier203" parent="." unique_id=1094849967 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.852465, 0, -24.077154)
+
+[node name="road_barrier204" parent="." unique_id=878713769 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.915716, 0.04513073, -25.623106)
+
+[node name="road_barrier205" parent="." unique_id=1093178203 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.797146, 0.22509885, 27.666355)
+
+[node name="road_barrier206" parent="." unique_id=1781224317 instance=ExtResource("1_su88d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.781706, 0.067148924, 24.372221)
+
+[node name="road_barrier207" parent="." unique_id=1804677009 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.016615, 0.10889435, -29.138517)
+
+[node name="road_barrier212" parent="." unique_id=229750958 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.61045, 0.10889435, -29.138517)
+
+[node name="road_barrier211" parent="." unique_id=935441440 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.122862, 0.10889435, -29.138517)
+
+[node name="road_barrier210" parent="." unique_id=437000253 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.67859, 0.10889435, -29.138517)
+
+[node name="road_barrier209" parent="." unique_id=1625472766 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.272423, 0.10889435, -29.138517)
+
+[node name="road_barrier208" parent="." unique_id=273609047 instance=ExtResource("1_su88d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.784836, 0.10889435, -29.138517)

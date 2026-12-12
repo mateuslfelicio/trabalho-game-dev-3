@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bmffnbehbibl4"]
+
+[ext_resource type="PackedScene" uid="uid://6s0cqm5e2pno" path="res://assets/Trees/Trees.fbx" id="1_a8bxk"]
+
+[node name="Trees" unique_id=150140075 instance=ExtResource("1_a8bxk")]

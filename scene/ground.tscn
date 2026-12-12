@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://j32y0yqx2vrc"]
+
+[ext_resource type="Texture2D" uid="uid://cpxqivg612pby" path="res://assets/cracked-asphalt_1k_color.jpg" id="1_6a60p"]
+[ext_resource type="Texture2D" uid="uid://nkk43gdbec8k" path="res://assets/cracked-asphalt_1k_normalgl.jpg" id="2_xmgbl"]
+[ext_resource type="Texture2D" uid="uid://bigm5qh4m7dfr" path="res://assets/cracked-asphalt_1k_roughness.jpg" id="3_bqhjn"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_oxc4g"]
+size = Vector2(60, 60)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hor8m"]
+albedo_color = Color(0.52156866, 0.5058824, 0.49019608, 1)
+albedo_texture = ExtResource("1_6a60p")
+roughness_texture = ExtResource("3_bqhjn")
+normal_enabled = true
+normal_texture = ExtResource("2_xmgbl")
+uv1_scale = Vector3(10, 10, 10)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vtjbo"]
+size = Vector3(60, 0.2, 60)
+
+[node name="Ground" type="Node3D" unique_id=1337763139]
+
+[node name="GorundMesh" type="MeshInstance3D" parent="." unique_id=1507829343]
+mesh = SubResource("PlaneMesh_oxc4g")
+surface_material_override/0 = SubResource("StandardMaterial3D_hor8m")
+
+[node name="GroundCollision" type="StaticBody3D" parent="." unique_id=1840283599]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GroundCollision" unique_id=433783324]
+shape = SubResource("BoxShape3D_vtjbo")
