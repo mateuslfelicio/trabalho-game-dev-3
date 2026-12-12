@@ -11,6 +11,7 @@ script = ExtResource("1_script")
 weapon_name = "Lança-foguetes"
 model_node_name = "rocket_launcher_2"
 fire_rate = 1.25
+ammo_type = &"rockets"
 magazine_size = 1
 max_reserve = 10
 reload_time = 0.7

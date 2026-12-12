@@ -5,6 +5,7 @@ extends Node3D
 
 signal weapon_changed(weapon: Weapon)
 signal ammo_changed(in_magazine: int, reserve: int)
+signal ammo_picked(weapon: Weapon, amount: int)
 
 @export var shooter: CollisionObject3D
 
@@ -61,6 +62,17 @@ func equip(index: int) -> void:
 	weapon_changed.emit(current)
 	await current.draw()
 	_switching = false
+
+
+## Entrega munição de um pickup para a arma desse tipo. Retorna false se não coube nada.
+func add_ammo(ammo_type: StringName, amount: int) -> bool:
+	for weapon in weapons:
+		if weapon.ammo_type == ammo_type:
+			var added := weapon.add_ammo(amount)
+			if added > 0:
+				ammo_picked.emit(weapon, added)
+				return true
+	return false
 
 
 func _on_weapon_ammo_changed(in_magazine: int, reserve: int, weapon: Weapon) -> void:
