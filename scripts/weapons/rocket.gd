@@ -12,6 +12,7 @@ var _exploded := false
 
 func _ready() -> void:
 	body_entered.connect(_on_body_entered)
+	$ImpactArea.area_entered.connect(_on_area_entered)
 	get_tree().create_timer(lifetime).timeout.connect(explode)
 
 
@@ -24,6 +25,10 @@ func launch(direction: Vector3, from: Node3D) -> void:
 
 func _on_body_entered(_body: Node) -> void:
 	# A colisão chega no meio do passo de física; a explosão é criada depois dele.
+	explode.call_deferred()
+
+
+func _on_area_entered(_area: Area3D) -> void:
 	explode.call_deferred()
 
 

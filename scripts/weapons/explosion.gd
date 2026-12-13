@@ -37,7 +37,9 @@ func _apply_blast() -> void:
 	query.shape = shape
 	query.transform = global_transform
 	query.collision_mask = affect_mask
+	query.collide_with_areas = true
 
+	var damaged_targets: Dictionary = {}
 	for result in get_world_3d().direct_space_state.intersect_shape(query, 32):
 		var body := result.collider as Node3D
 		if body == null:
@@ -46,9 +48,13 @@ func _apply_blast() -> void:
 		var falloff := clampf(1.0 - offset.length() / radius, 0.0, 1.0)
 		var direction := (offset + Vector3.UP * 0.5).normalized()
 
-		if body.has_method("take_damage"):
-			var multiplier := self_damage_scale if body == source else 1.0
-			body.take_damage(roundi(damage * falloff * multiplier))
+		var damage_target: Node = body
+		while damage_target != null and not damage_target.has_method("take_damage"):
+			damage_target = damage_target.get_parent()
+		if damage_target != null and not damaged_targets.has(damage_target):
+			damaged_targets[damage_target] = true
+			var multiplier := self_damage_scale if damage_target == source else 1.0
+			damage_target.call("take_damage", roundi(damage * falloff * multiplier))
 		if body is RigidBody3D:
 			body.apply_central_impulse(direction * force * falloff)
 		elif body.has_method("apply_knockback"):

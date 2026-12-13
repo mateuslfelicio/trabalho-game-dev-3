@@ -4,14 +4,15 @@
 [ext_resource type="PackedScene" uid="uid://t6eqdjhxdjoc" path="res://scene/barriers.tscn" id="2_02eqj"]
 [ext_resource type="PackedScene" uid="uid://xepyqby21u56" path="res://scene/buildings.tscn" id="3_50rem"]
 [ext_resource type="PackedScene" uid="uid://dtsth14a2rvji" path="res://scene/props.tscn" id="4_02eqj"]
-[ext_resource type="Script" path="res://scripts/game.gd" id="5_game"]
-[ext_resource type="Script" path="res://scripts/level/static_collision.gd" id="6_collision"]
-[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="7_player"]
+[ext_resource type="Script" uid="uid://dgfuvxpgthixr" path="res://scripts/game.gd" id="5_game"]
+[ext_resource type="Script" uid="uid://bamaibutmddwx" path="res://scripts/level/static_collision.gd" id="6_collision"]
+[ext_resource type="PackedScene" uid="uid://b6i3hjehkfq62" path="res://scenes/player/player.tscn" id="7_player"]
 [ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="8_hud"]
-[ext_resource type="PackedScene" path="res://scenes/pause_menu.tscn" id="9_pause"]
+[ext_resource type="PackedScene" uid="uid://dr482wrero7wm" path="res://scenes/pause_menu.tscn" id="9_pause"]
 [ext_resource type="PackedScene" path="res://scenes/props/crate.tscn" id="10_crate"]
 [ext_resource type="PackedScene" path="res://scenes/pickups/shells_pickup.tscn" id="11_shells"]
 [ext_resource type="PackedScene" path="res://scenes/pickups/rockets_pickup.tscn" id="12_rockets"]
+[ext_resource type="PackedScene" uid="uid://l2pxm1anew0a" path="res://scene/lost_soul.tscn" id="13_e38di"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_tjqua"]
 
@@ -42,75 +43,78 @@ script = ExtResource("5_game")
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=290379446]
 environment = SubResource("Environment_eofqg")
 
-[node name="CollisionBuilder" type="Node" parent="." node_paths=PackedStringArray("roots")]
+[node name="CollisionBuilder" type="Node" parent="." unique_id=622181287 node_paths=PackedStringArray("roots")]
 script = ExtResource("6_collision")
 roots = [NodePath("../barriers"), NodePath("../Buildings"), NodePath("../props")]
 
-[node name="Boundaries" type="StaticBody3D" parent="."]
+[node name="Boundaries" type="StaticBody3D" parent="." unique_id=706781629]
 
-[node name="North" type="CollisionShape3D" parent="Boundaries"]
+[node name="North" type="CollisionShape3D" parent="Boundaries" unique_id=575187649]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, -30.5)
 shape = SubResource("BoxShape3D_boundary_ns")
 
-[node name="South" type="CollisionShape3D" parent="Boundaries"]
+[node name="South" type="CollisionShape3D" parent="Boundaries" unique_id=1302141673]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 30.5)
 shape = SubResource("BoxShape3D_boundary_ns")
 
-[node name="East" type="CollisionShape3D" parent="Boundaries"]
+[node name="East" type="CollisionShape3D" parent="Boundaries" unique_id=551668619]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.5, 6, 0)
 shape = SubResource("BoxShape3D_boundary_ew")
 
-[node name="West" type="CollisionShape3D" parent="Boundaries"]
+[node name="West" type="CollisionShape3D" parent="Boundaries" unique_id=909408142]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.5, 6, 0)
 shape = SubResource("BoxShape3D_boundary_ew")
 
-[node name="BreakableCrates" type="Node3D" parent="."]
+[node name="BreakableCrates" type="Node3D" parent="." unique_id=1618092189]
 
-[node name="CrateShells1" parent="BreakableCrates" instance=ExtResource("10_crate")]
+[node name="CrateShells1" parent="BreakableCrates" unique_id=984079219 instance=ExtResource("10_crate")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.39, -4)
 drop_scene = ExtResource("11_shells")
 
-[node name="CrateShells2" parent="BreakableCrates" instance=ExtResource("10_crate")]
+[node name="CrateShells2" parent="BreakableCrates" unique_id=806346769 instance=ExtResource("10_crate")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.85, 0.39, -4)
 drop_scene = ExtResource("11_shells")
 
-[node name="CrateRockets3" parent="BreakableCrates" instance=ExtResource("10_crate")]
+[node name="CrateRockets3" parent="BreakableCrates" unique_id=1204999510 instance=ExtResource("10_crate")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0.39, -6)
 drop_scene = ExtResource("12_rockets")
 
-[node name="CrateShells4" parent="BreakableCrates" instance=ExtResource("10_crate")]
+[node name="CrateShells4" parent="BreakableCrates" unique_id=679277545 instance=ExtResource("10_crate")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39, 14)
 drop_scene = ExtResource("11_shells")
 
-[node name="CrateShells5" parent="BreakableCrates" instance=ExtResource("10_crate")]
+[node name="CrateShells5" parent="BreakableCrates" unique_id=567592422 instance=ExtResource("10_crate")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0.39, -14)
 drop_scene = ExtResource("11_shells")
 
-[node name="CrateRockets6" parent="BreakableCrates" instance=ExtResource("10_crate")]
+[node name="CrateRockets6" parent="BreakableCrates" unique_id=639148624 instance=ExtResource("10_crate")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.5, 0.39, 11)
 drop_scene = ExtResource("12_rockets")
 
-[node name="CrateShells7" parent="BreakableCrates" instance=ExtResource("10_crate")]
+[node name="CrateShells7" parent="BreakableCrates" unique_id=1342061706 instance=ExtResource("10_crate")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39, -24)
 drop_scene = ExtResource("11_shells")
 
-[node name="CrateRockets8" parent="BreakableCrates" instance=ExtResource("10_crate")]
+[node name="CrateRockets8" parent="BreakableCrates" unique_id=22753806 instance=ExtResource("10_crate")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0.39, -10)
 drop_scene = ExtResource("12_rockets")
 
-[node name="CrateShells9" parent="BreakableCrates" instance=ExtResource("10_crate")]
+[node name="CrateShells9" parent="BreakableCrates" unique_id=712414321 instance=ExtResource("10_crate")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0.39, 26)
 drop_scene = ExtResource("11_shells")
 
-[node name="Player" parent="." instance=ExtResource("7_player")]
+[node name="Player" parent="." unique_id=350127735 instance=ExtResource("7_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 2)
 
-[node name="UI" type="CanvasLayer" parent="."]
+[node name="UI" type="CanvasLayer" parent="." unique_id=1958347461]
 
-[node name="HUD" parent="UI" node_paths=PackedStringArray("player") instance=ExtResource("8_hud")]
+[node name="HUD" parent="UI" unique_id=1751851693 node_paths=PackedStringArray("player") instance=ExtResource("8_hud")]
 player = NodePath("../../Player")
 
-[node name="PauseLayer" type="CanvasLayer" parent="."]
+[node name="PauseLayer" type="CanvasLayer" parent="." unique_id=1594379495]
 layer = 2
 
-[node name="PauseMenu" parent="PauseLayer" instance=ExtResource("9_pause")]
+[node name="PauseMenu" parent="PauseLayer" unique_id=601793395 instance=ExtResource("9_pause")]
+
+[node name="Sketchfab_Scene" parent="." unique_id=749519299 instance=ExtResource("13_e38di")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.60273933, 0.39079857, -15.963987)

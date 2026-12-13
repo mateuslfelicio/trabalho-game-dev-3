@@ -36,6 +36,13 @@ mesh = SubResource("CapsuleMesh_rocket")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 shape = SubResource("SphereShape3D_rocket")
 
+[node name="ImpactArea" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ImpactArea"]
+shape = SubResource("SphereShape3D_rocket")
+
 [node name="Light" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.3)
 light_color = Color(1, 0.55, 0.2, 1)

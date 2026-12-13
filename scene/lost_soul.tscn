@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://l2pxm1anew0a"]
+
+[ext_resource type="PackedScene" uid="uid://ch5luivajx8le" path="res://assets/enemies/lost_soul/doom_eternal_lost_soul_toy.glb" id="1_ttnda"]
+[ext_resource type="Script" uid="uid://b6a7t2ybrwhys" path="res://scripts/lost_soul.gd" id="2_k1h5q"]
+[ext_resource type="Script" uid="uid://dpwcwmvo7jads" path="res://scripts/lost_soul_hitbox.gd" id="3_hitbox"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_ou1ih"]
+radius = 5.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_k1h5q"]
+radius = 50.0
+
+[node name="Sketchfab_Scene" unique_id=749519299 groups=["enemy"] instance=ExtResource("1_ttnda")]
+transform = Transform3D(-4.371139e-09, 0, 0.10000001, 0, 0.1, 0, -0.10000001, 0, -4.371139e-09, 0, 0, 0)
+script = ExtResource("2_k1h5q")
+
+[node name="Area3D" type="Area3D" parent="." index="1" unique_id=154002940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.67799, 0)
+collision_layer = 5
+collision_mask = 7
+script = ExtResource("3_hitbox")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=1970591940]
+shape = SubResource("SphereShape3D_ou1ih")
+
+[node name="Node3D" type="Node3D" parent="." index="2" unique_id=1171023382]
+
+[node name="Area3D" type="Area3D" parent="Node3D" index="0" unique_id=1973848945]
+collision_layer = 4
+collision_mask = 3
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/Area3D" index="0" unique_id=1787839167]
+shape = SubResource("SphereShape3D_k1h5q")

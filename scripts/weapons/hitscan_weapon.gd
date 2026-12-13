@@ -34,6 +34,7 @@ func _fire() -> void:
 	for i in pellets:
 		var direction := _spread_direction()
 		var query := PhysicsRayQueryParameters3D.create(origin, origin + direction * max_range, hit_mask, [shooter.get_rid()])
+		query.collide_with_areas = true
 		var hit := space.intersect_ray(query)
 		if not hit.is_empty():
 			_apply_hit(hit, direction)
@@ -52,8 +53,12 @@ func _spread_direction() -> Vector3:
 
 func _apply_hit(hit: Dictionary, direction: Vector3) -> void:
 	var collider: Object = hit.collider
-	if collider.has_method("take_damage"):
-		collider.take_damage(damage)
+	var damage_target := collider as Node
+	while damage_target != null:
+		if damage_target.has_method("take_damage"):
+			damage_target.call("take_damage", damage)
+			break
+		damage_target = damage_target.get_parent()
 	if collider is RigidBody3D:
 		collider.apply_impulse(direction * impact_force, hit.position - collider.global_position)
 	_spawn_impact(hit.position, hit.normal)

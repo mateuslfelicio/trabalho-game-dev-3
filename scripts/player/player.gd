@@ -50,6 +50,7 @@ var _bob_time := 0.0
 
 
 func _ready() -> void:
+	GameManager.character = self
 	health = max_health
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
