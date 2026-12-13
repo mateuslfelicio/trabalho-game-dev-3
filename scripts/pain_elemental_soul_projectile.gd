@@ -1,0 +1,36 @@
+class_name PainElementalSoulProjectile
+extends Area3D
+
+@export var speed := 9.0
+@export var lifetime := 7.0
+@export var lost_soul_scene: PackedScene
+
+var _direction := Vector3.ZERO
+var _spent := false
+
+
+func _ready() -> void:
+	assert(lost_soul_scene != null, "Special projectile requires a Lost Soul scene")
+	body_entered.connect(_on_body_entered)
+	get_tree().create_timer(lifetime).timeout.connect(queue_free)
+
+
+func launch(direction: Vector3) -> void:
+	_direction = direction.normalized()
+
+
+func _physics_process(delta: float) -> void:
+	if _direction.length_squared() > 0.0:
+		global_position += _direction * speed * delta
+
+
+func _on_body_entered(_body: Node3D) -> void:
+	if _spent:
+		return
+	_spent = true
+
+	var lost_soul := lost_soul_scene.instantiate() as Node3D
+	assert(lost_soul != null, "Lost Soul scene root must be Node3D")
+	get_tree().current_scene.add_child(lost_soul)
+	lost_soul.global_position = global_position
+	queue_free()
