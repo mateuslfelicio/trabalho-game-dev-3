@@ -4,6 +4,9 @@
 [ext_resource type="Script" uid="uid://btgrhb84r07so" path="res://scripts/pain_elemental.gd" id="2_script"]
 [ext_resource type="PackedScene" path="res://scenes/enemies/cacodemon_projectile.tscn" id="3_normal_projectile"]
 [ext_resource type="PackedScene" path="res://scenes/enemies/pain_elemental_soul_projectile.tscn" id="4_special_projectile"]
+[ext_resource type="AudioStream" path="res://assets/sounds/enemies/pain_elemental/painSight.wav" id="snd_sight"]
+[ext_resource type="AudioStream" path="res://assets/sounds/enemies/pain_elemental/painAttack.wav" id="snd_attack"]
+[ext_resource type="AudioStream" path="res://assets/sounds/enemies/pain_elemental/injured.wav" id="snd_injured"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_hitbox"]
 radius = 10.203558
@@ -17,6 +20,10 @@ script = ExtResource("2_script")
 hp = 600
 normal_projectile_scene = ExtResource("3_normal_projectile")
 special_projectile_scene = ExtResource("4_special_projectile")
+sight_sound = ExtResource("snd_sight")
+attack_sound = ExtResource("snd_attack")
+injured_sound = ExtResource("snd_injured")
+death_sound = ExtResource("snd_injured")
 
 [node name="Hitbox" type="Area3D" parent="." index="1" unique_id=1646617288]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.388842, 0)
