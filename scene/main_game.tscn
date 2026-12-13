@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://dtsth14a2rvji" path="res://scene/props.tscn" id="4_02eqj"]
 [ext_resource type="Script" uid="uid://dgfuvxpgthixr" path="res://scripts/game.gd" id="5_game"]
 [ext_resource type="Script" uid="uid://bamaibutmddwx" path="res://scripts/level/static_collision.gd" id="6_collision"]
+[ext_resource type="Texture2D" uid="uid://db1u2swsmnsln" path="res://assets/scythian_tombs_puresky_2k.exr" id="6_uk6p5"]
 [ext_resource type="PackedScene" uid="uid://b6i3hjehkfq62" path="res://scenes/player/player.tscn" id="7_player"]
 [ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="8_hud"]
 [ext_resource type="PackedScene" uid="uid://dr482wrero7wm" path="res://scenes/pause_menu.tscn" id="9_pause"]
@@ -16,14 +17,24 @@
 [ext_resource type="PackedScene" uid="uid://b6cne2fy1x714" path="res://scene/cacodemon.tscn" id="14_c56c2"]
 [ext_resource type="PackedScene" uid="uid://bev2lc4xod504" path="res://scene/pain_elemental.tscn" id="15_lejsf"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_tjqua"]
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_p2op2"]
+panorama = ExtResource("6_uk6p5")
 
 [sub_resource type="Sky" id="Sky_cqbp4"]
-sky_material = SubResource("ProceduralSkyMaterial_tjqua")
+sky_material = SubResource("PanoramaSkyMaterial_p2op2")
+radiance_size = 2
 
 [sub_resource type="Environment" id="Environment_eofqg"]
 background_mode = 2
+background_energy_multiplier = 0.7
 sky = SubResource("Sky_cqbp4")
+fog_enabled = true
+fog_light_color = Color(0.5411765, 0.45882353, 0.3764706, 1)
+fog_light_energy = 1.44
+fog_sun_scatter = 0.64
+fog_sky_affect = 0.657
+adjustment_enabled = true
+adjustment_saturation = 0.6
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_boundary_ns"]
 size = Vector3(62, 12, 1)
