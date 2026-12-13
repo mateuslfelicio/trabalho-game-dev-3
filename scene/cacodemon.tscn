@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://b6cne2fy1x714"]
+
+[ext_resource type="PackedScene" uid="uid://81xsgxrnda1b" path="res://assets/enemies/cacodemon/doom_eternal_cacodemon_toy.glb" id="1_058ag"]
+[ext_resource type="Script" uid="uid://cnwbhx86vk6x5" path="res://scripts/cacodemon.gd" id="2_script"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/cacodemon_projectile.tscn" id="3_projectile"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_hitbox"]
+radius = 5.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_detection"]
+radius = 50.0
+
+[node name="Sketchfab_Scene" unique_id=100877850 groups=["enemy"] instance=ExtResource("1_058ag")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+script = ExtResource("2_script")
+projectile_scene = ExtResource("3_projectile")
+
+[node name="Hitbox" type="Area3D" parent="." index="1" unique_id=295179437]
+collision_layer = 4
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox" index="0" unique_id=265411045]
+shape = SubResource("SphereShape3D_hitbox")
+
+[node name="DetectionArea" type="Area3D" parent="." index="2" unique_id=487580358]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea" index="0" unique_id=1857834593]
+shape = SubResource("SphereShape3D_detection")

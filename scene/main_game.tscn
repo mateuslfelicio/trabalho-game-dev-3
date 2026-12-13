@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" path="res://scenes/pickups/shells_pickup.tscn" id="11_shells"]
 [ext_resource type="PackedScene" path="res://scenes/pickups/rockets_pickup.tscn" id="12_rockets"]
 [ext_resource type="PackedScene" uid="uid://l2pxm1anew0a" path="res://scene/lost_soul.tscn" id="13_e38di"]
+[ext_resource type="PackedScene" uid="uid://b6cne2fy1x714" path="res://scene/cacodemon.tscn" id="14_c56c2"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_tjqua"]
 
@@ -117,4 +118,7 @@ layer = 2
 [node name="PauseMenu" parent="PauseLayer" unique_id=601793395 instance=ExtResource("9_pause")]
 
 [node name="Sketchfab_Scene" parent="." unique_id=749519299 instance=ExtResource("13_e38di")]
-transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.60273933, 0.39079857, -15.963987)
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.60273933, 0.39079857, -12.7817745)
+
+[node name="Sketchfab_Scene2" parent="." unique_id=100877850 instance=ExtResource("14_c56c2")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 4.315855, 10.806618)
