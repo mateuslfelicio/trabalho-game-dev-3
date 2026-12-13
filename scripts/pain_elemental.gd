@@ -12,6 +12,12 @@ extends Node3D
 @export var projectile_spawn_height := 0.4
 @export var player_target_height := 1.0
 @export var turn_speed := 5.0
+@export_group("Sounds")
+@export var sight_sound: AudioStream
+@export var attack_sound: AudioStream
+@export var injured_sound: AudioStream
+@export var death_sound: AudioStream
+@export var injured_sound_cooldown := 0.3
 
 enum State { APPROACHING, AIMING, NORMAL_BURST }
 
@@ -21,6 +27,8 @@ var _shots_remaining := 0
 var _shot_time_left := 0.0
 var _special_projectiles_remaining := 0
 var _next_attack_is_special := false
+var _has_seen_player := false
+var _injured_cooldown_left := 0.0
 
 
 func _ready() -> void:
@@ -35,6 +43,10 @@ func _physics_process(delta: float) -> void:
 	if not is_instance_valid(player):
 		return
 
+	_injured_cooldown_left = maxf(_injured_cooldown_left - delta, 0.0)
+	if not _has_seen_player and _horizontal_offset(player.global_position).length() <= attack_range:
+		_has_seen_player = true
+		EnemySound.play_at(self, sight_sound)
 	_face_player(player, delta)
 	if _state != State.NORMAL_BURST:
 		var offset := _horizontal_offset(player.global_position)
@@ -71,6 +83,7 @@ func _update_aiming(player: Player, delta: float) -> void:
 
 
 func _start_next_attack(player: Player) -> void:
+	EnemySound.play_at(self, attack_sound)
 	if _next_attack_is_special and _special_projectiles_remaining > 0:
 		_fire_special_projectile(player)
 		_special_projectiles_remaining -= 1
@@ -167,5 +180,10 @@ func take_damage(amount: int) -> void:
 	if amount <= 0 or hp <= 0:
 		return
 	hp -= amount
+	_has_seen_player = true
 	if hp <= 0:
+		EnemySound.play_at(self, death_sound)
 		queue_free()
+	elif _injured_cooldown_left <= 0.0:
+		_injured_cooldown_left = injured_sound_cooldown
+		EnemySound.play_at(self, injured_sound)

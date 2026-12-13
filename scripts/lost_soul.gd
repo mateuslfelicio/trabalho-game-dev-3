@@ -16,6 +16,11 @@ extends Node3D
 @export var dash_hit_distance := 1.0
 @export var wander_speed := 1.5
 @export var wander_radius := 2.5
+@export_group("Sounds")
+@export var attack_sound: AudioStream
+@export var injured_sound: AudioStream
+@export var death_sound: AudioStream
+@export var injured_sound_cooldown := 0.3
 
 var detect_player := false
 var _is_dashing := false
@@ -28,6 +33,7 @@ var _dash_cooldown_left := 0.0
 var _dash_hit_player := false
 var _wander_target := Vector3.ZERO
 var _wander_time_left := 0.0
+var _injured_cooldown_left := 0.0
 
 func _ready() -> void:
 	animation()
@@ -39,6 +45,7 @@ func start_hunting() -> void:
 
 
 func _physics_process(delta: float) -> void:
+	_injured_cooldown_left = maxf(_injured_cooldown_left - delta, 0.0)
 	if not detect_player:
 		return
 
@@ -79,11 +86,17 @@ func animation() -> void:
 	tween.tween_property(self, "position:y", original_height-float_dist,float_period)
 	
 func take_damage(amount: int) -> void:
+	if hp <= 0:
+		return
 	hp -= amount
 	detect_player = true
 	print("vai tomando")
 	if hp <= 0:
+		EnemySound.play_at(self, death_sound)
 		queue_free()
+	elif _injured_cooldown_left <= 0.0:
+		_injured_cooldown_left = injured_sound_cooldown
+		EnemySound.play_at(self, injured_sound)
 
 
 func _follow_player(player: Node3D, delta: float) -> void:
@@ -140,6 +153,7 @@ func _launch_dash(player: Player) -> void:
 	_dash_time_left = dash_duration
 	_dash_hit_player = false
 	_is_dashing = true
+	EnemySound.play_at(self, attack_sound)
 
 
 func _update_dash(player: Player, delta: float) -> void:

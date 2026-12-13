@@ -2,6 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://ch5luivajx8le" path="res://assets/enemies/lost_soul/doom_eternal_lost_soul_toy.glb" id="1_ttnda"]
 [ext_resource type="Script" uid="uid://b6a7t2ybrwhys" path="res://scripts/lost_soul.gd" id="2_k1h5q"]
+[ext_resource type="AudioStream" path="res://assets/sounds/enemies/lost_soul/lost_soul_attack.wav" id="snd_attack"]
+[ext_resource type="AudioStream" path="res://assets/sounds/enemies/lost_soul/injured.wav" id="snd_injured"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_ou1ih"]
 radius = 5.0
@@ -12,6 +14,9 @@ radius = 50.0
 [node name="Sketchfab_Scene" unique_id=749519299 groups=["enemy"] instance=ExtResource("1_ttnda")]
 transform = Transform3D(-4.371139e-09, 0, 0.10000001, 0, 0.1, 0, -0.10000001, 0, -4.371139e-09, 0, 0, 0)
 script = ExtResource("2_k1h5q")
+attack_sound = ExtResource("snd_attack")
+injured_sound = ExtResource("snd_injured")
+death_sound = ExtResource("snd_injured")
 
 [node name="Hitbox" type="Area3D" parent="." index="1" unique_id=154002940]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.67799, 0)
