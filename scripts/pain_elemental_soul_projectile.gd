@@ -11,6 +11,7 @@ var _spent := false
 
 func _ready() -> void:
 	assert(lost_soul_scene != null, "Special projectile requires a Lost Soul scene")
+	add_to_group("enemy_spawner_projectiles")
 	body_entered.connect(_on_body_entered)
 	get_tree().create_timer(lifetime).timeout.connect(queue_free)
 
