@@ -10,6 +10,15 @@ extends Node3D
 @export var projectile_spawn_height := 0.35
 @export var player_target_height := 1.0
 @export var turn_speed := 5.0
+@export_group("Sounds")
+@export var sight_sound: AudioStream
+@export var nearby_sound: AudioStream
+@export var attack_sound: AudioStream
+@export var injured_sound: AudioStream
+@export var death_sound: AudioStream
+@export var nearby_interval_min := 4.0
+@export var nearby_interval_max := 8.0
+@export var injured_sound_cooldown := 0.3
 
 enum State { APPROACHING, AIMING, FIRING }
 
@@ -17,11 +26,15 @@ var _state := State.AIMING
 var _state_time_left := 0.0
 var _shots_remaining := 0
 var _shot_time_left := 0.0
+var _has_seen_player := false
+var _nearby_time_left := 0.0
+var _injured_cooldown_left := 0.0
 
 
 func _ready() -> void:
 	assert(projectile_scene != null, "Cacodemon requires a projectile scene")
 	_state_time_left = aim_duration
+	_nearby_time_left = randf_range(nearby_interval_min, nearby_interval_max)
 
 
 func _physics_process(delta: float) -> void:
@@ -29,6 +42,8 @@ func _physics_process(delta: float) -> void:
 	if not is_instance_valid(player):
 		return
 
+	_injured_cooldown_left = maxf(_injured_cooldown_left - delta, 0.0)
+	_update_ambient_sounds(player, delta)
 	_face_player(player, delta)
 	if _state != State.FIRING:
 		var offset := _horizontal_offset(player.global_position)
@@ -47,6 +62,19 @@ func _physics_process(delta: float) -> void:
 			_update_aiming(delta)
 		State.FIRING:
 			_update_firing(player, delta)
+
+
+func _update_ambient_sounds(player: Player, delta: float) -> void:
+	if not _has_seen_player:
+		if _horizontal_offset(player.global_position).length() <= attack_range:
+			_has_seen_player = true
+			EnemySound.play_at(self, sight_sound)
+		return
+
+	_nearby_time_left -= delta
+	if _nearby_time_left <= 0.0:
+		_nearby_time_left = randf_range(nearby_interval_min, nearby_interval_max)
+		EnemySound.play_at(self, nearby_sound)
 
 
 func _approach_player(player: Player, delta: float) -> void:
@@ -73,6 +101,7 @@ func _begin_burst() -> void:
 
 	_state = State.FIRING
 	_shot_time_left = 0.0
+	EnemySound.play_at(self, attack_sound)
 
 
 func _update_firing(player: Player, delta: float) -> void:
@@ -139,6 +168,11 @@ func take_damage(amount: int) -> void:
 	if amount <= 0 or hp <= 0:
 		return
 	hp -= amount
+	_has_seen_player = true
 
 	if hp <= 0:
+		EnemySound.play_at(self, death_sound)
 		queue_free()
+	elif _injured_cooldown_left <= 0.0:
+		_injured_cooldown_left = injured_sound_cooldown
+		EnemySound.play_at(self, injured_sound)

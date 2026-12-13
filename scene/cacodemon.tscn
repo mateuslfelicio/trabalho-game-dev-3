@@ -3,6 +3,11 @@
 [ext_resource type="PackedScene" uid="uid://81xsgxrnda1b" path="res://assets/enemies/cacodemon/doom_eternal_cacodemon_toy.glb" id="1_058ag"]
 [ext_resource type="Script" uid="uid://cnwbhx86vk6x5" path="res://scripts/cacodemon.gd" id="2_script"]
 [ext_resource type="PackedScene" path="res://scenes/enemies/cacodemon_projectile.tscn" id="3_projectile"]
+[ext_resource type="AudioStream" path="res://assets/sounds/enemies/cacodemon/cacodemonSight.wav" id="snd_sight"]
+[ext_resource type="AudioStream" path="res://assets/sounds/enemies/cacodemon/cacodemonNearby.wav" id="snd_nearby"]
+[ext_resource type="AudioStream" path="res://assets/sounds/enemies/cacodemon/cacodemonAttack.wav" id="snd_attack"]
+[ext_resource type="AudioStream" path="res://assets/sounds/enemies/cacodemon/cacodemonInjured.wav" id="snd_injured"]
+[ext_resource type="AudioStream" path="res://assets/sounds/enemies/cacodemon/cacodemonDeath.wav" id="snd_death"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_hitbox"]
 radius = 9.0
@@ -14,6 +19,11 @@ radius = 50.0
 transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
 script = ExtResource("2_script")
 projectile_scene = ExtResource("3_projectile")
+sight_sound = ExtResource("snd_sight")
+nearby_sound = ExtResource("snd_nearby")
+attack_sound = ExtResource("snd_attack")
+injured_sound = ExtResource("snd_injured")
+death_sound = ExtResource("snd_death")
 
 [node name="Hitbox" type="Area3D" parent="." index="1" unique_id=295179437]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.875605, 0)
