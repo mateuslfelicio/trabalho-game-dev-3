@@ -14,6 +14,7 @@ radius = 50.0
 [node name="Sketchfab_Scene" unique_id=1624347394 groups=["enemy"] instance=ExtResource("1_6djje")]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
 script = ExtResource("2_script")
+hp = 600
 normal_projectile_scene = ExtResource("3_normal_projectile")
 special_projectile_scene = ExtResource("4_special_projectile")
 

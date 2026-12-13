@@ -1,3 +1,4 @@
+class_name LostSoul
 extends Node3D
 
 @export var float_dist := 0.2
@@ -30,7 +31,11 @@ var _wander_time_left := 0.0
 
 func _ready() -> void:
 	animation()
-	$Node3D/Area3D.body_entered.connect(_on_detection_area_body_entered)
+	$DetectionArea.body_entered.connect(_on_detection_area_body_entered)
+
+
+func start_hunting() -> void:
+	detect_player = true
 
 
 func _physics_process(delta: float) -> void:
@@ -75,6 +80,7 @@ func animation() -> void:
 	
 func take_damage(amount: int) -> void:
 	hp -= amount
+	detect_player = true
 	print("vai tomando")
 	if hp <= 0:
 		queue_free()
