@@ -22,7 +22,7 @@ extends Node3D
 @export var death_sound: AudioStream
 @export var injured_sound_cooldown := 0.3
 
-var detect_player := false
+var detect_player := true
 var _is_dashing := false
 var _is_preparing_dash := false
 var _dash_direction := Vector3.ZERO
